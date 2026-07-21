@@ -13,6 +13,7 @@ import net.neoforged.fml.common.Mod;
 public class CreateRedButton {
 
     public static final String MODID = "create_red_button";
+    public static final String NAME = "Create: Red Button";
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public CreateRedButton(IEventBus modEventBus, ModContainer modContainer) {

@@ -43,10 +43,6 @@ public class LinkedRedButtonItem extends Item implements MenuProvider {
             return InteractionResult.PASS;
         }
         if (!player.isShiftKeyDown() && AllBlocks.REDSTONE_LINK.has(context.getLevel().getBlockState(context.getClickedPos()))) {
-            if (context.getLevel().isClientSide) {
-                RedButtonClientHandler.beginBinding(context.getClickedPos());
-            }
-            player.getCooldowns().addCooldown(this, 2);
             return InteractionResult.SUCCESS;
         }
         return use(context.getLevel(), player, context.getHand()).getResult();

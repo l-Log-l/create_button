@@ -14,5 +14,6 @@
   "container.create_red_button.linked_red_button": "Linked Red Button",
 
   "create_red_button.frequency.first": "Frequency #1",
-  "create_red_button.frequency.second": "Frequency #2"
+  "create_red_button.frequency.second": "Frequency #2",
+  "create_red_button.keyinfo.activate": "Activate Linked Red Button"
 }

@@ -14,5 +14,8 @@
   "container.create_red_button.linked_red_button": "Беспроводная Кнопка",
 
   "create_red_button.frequency.first": "Частота #1",
-  "create_red_button.frequency.second": "Частота #2"
+  "create_red_button.frequency.second": "Частота #2",
+  
+  "create_red_button.keyinfo.activate": "Активировать связанную красную кнопку"
+
 }
