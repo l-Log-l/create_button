@@ -48,9 +48,7 @@ authors="Log"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-Adds a Linked Red Button for Create.
-
-A placeable wireless redstone button that can be paired with Redstone Links.
+Adds a wireless Redstone button that can be used in the world and linked to Redstone Links.
 
 Source:
 https://github.com/l-Log-l/create_button
