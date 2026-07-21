@@ -1,0 +1,22 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
+	"textures": {
+		"0": "create_red_button:item/linked_red_button",
+		"particle": "create_red_button:item/linked_red_button"
+	},
+	"elements": [
+		{
+			"from": [7, 1, 8],
+			"to": [9, 3, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 2]},
+			"faces": {
+				"north": {"uv": [2, 11, 4, 13], "texture": "#0"},
+				"east": {"uv": [2, 13, 4, 14], "texture": "#0"},
+				"south": {"uv": [2, 11, 4, 13], "texture": "#0"},
+				"west": {"uv": [2, 11, 4, 13], "texture": "#0"},
+				"up": {"uv": [2, 11, 4, 13], "texture": "#0"}
+			}
+		}
+	]
+}

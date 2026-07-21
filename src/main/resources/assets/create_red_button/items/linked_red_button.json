@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "create_red_button:item/linked_red_button/item"
+  }
+}

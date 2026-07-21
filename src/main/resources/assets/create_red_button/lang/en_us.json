@@ -1,0 +1,18 @@
+{
+  "itemGroup.create_red_button": "Create: Red Button",
+
+  "item.create_red_button.linked_red_button": "Linked Red Button",
+
+  "item.create_red_button.linked_red_button.tooltip.summary": "Provides _manual control_ over a _Redstone Link_ assigned to its _single button_.",
+
+  "item.create_red_button.linked_red_button.tooltip.condition1": "Right-click while holding",
+  "item.create_red_button.linked_red_button.tooltip.behaviour1": "_Activates_ the button. _Movement controls_ are _captured_ while it is _active_.",
+
+  "item.create_red_button.linked_red_button.tooltip.condition2": "Shift + Right-click",
+  "item.create_red_button.linked_red_button.tooltip.behaviour2": "Opens the _configuration interface_.",
+
+  "container.create_red_button.linked_red_button": "Linked Red Button",
+
+  "create_red_button.frequency.first": "Frequency #1",
+  "create_red_button.frequency.second": "Frequency #2"
+}

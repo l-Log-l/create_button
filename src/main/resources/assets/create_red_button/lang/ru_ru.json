@@ -1,0 +1,18 @@
+{
+  "itemGroup.create_red_button": "Create: Красная Кнопка",
+
+  "item.create_red_button.linked_red_button": "Беспроводная Кнопка",
+
+  "item.create_red_button.linked_red_button.tooltip.summary": "Предоставляет _ручное управление_ одним _редстоуновым передатчиком_, привязанным к этой _кнопке_.",
+
+  "item.create_red_button.linked_red_button.tooltip.condition1": "ПКМ с предметом",
+  "item.create_red_button.linked_red_button.tooltip.behaviour1": "_Включает_ кнопку. Пока она _активна_, передатчик получает сигнал.",
+
+  "item.create_red_button.linked_red_button.tooltip.condition2": "ПКМ крадучись",
+  "item.create_red_button.linked_red_button.tooltip.behaviour2": "Открывает _интерфейс настройки_ частоты.",
+
+  "container.create_red_button.linked_red_button": "Беспроводная Кнопка",
+
+  "create_red_button.frequency.first": "Частота #1",
+  "create_red_button.frequency.second": "Частота #2"
+}

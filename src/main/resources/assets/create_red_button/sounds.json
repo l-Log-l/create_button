@@ -1,0 +1,17 @@
+{
+  "s_on": {
+    "sounds": [
+      "create_red_button:s-on"
+    ]
+  },
+  "s_off": {
+    "sounds": [
+      "create_red_button:s-off"
+    ]
+  },
+  "click": {
+    "sounds": [
+      "create_red_button:click"
+    ]
+  }
+}
